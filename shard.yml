@@ -1,0 +1,10 @@
+name: ara4187
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Gentle Caregiver for Grieving a Pet — Gentle daily-care assistant for grieving a pet with a checklist, notes and warning signs — at your own pace, with no deadline for grief (ARA 4187, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4187:
+    main: src/main.cr
