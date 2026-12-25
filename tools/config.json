@@ -1,0 +1,33 @@
+{
+ "n": 4187,
+ "name": "Gentle Caregiver for Grieving a Pet",
+ "function": "Gentle daily-care assistant for grieving a pet with a checklist, notes and warning signs — at your own pace, with no deadline for grief",
+ "palette": "#e7c9a9",
+ "layout": "split",
+ "port": 41870,
+ "defaults": [
+  10.0,
+  3.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  7.0,
+  0.88,
+  10.0,
+  30.0
+ ],
+ "inputs": [
+  "Checklist items",
+  "Checked today",
+  "Checks per day",
+  "Days in this cycle"
+ ],
+ "outputs": [
+  "Items still open",
+  "Needed per day",
+  "Projected checked",
+  "Checked so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 104 v-34\" stroke=\"#e7c9a9\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M60 62 C44 46 44 28 60 12 C76 28 76 46 60 62Z\" fill=\"#e7c9a9\"/><ellipse cx=\"60\" cy=\"106\" rx=\"26\" ry=\"7\" fill=\"#e7c9a9\" opacity=\".6\"/></svg>"
+}
